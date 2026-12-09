@@ -4,6 +4,11 @@ Release notes from `0.1.1` onward.
 
 **Language:** [ไทย](CHANGELOG.md) | [English](CHANGELOG_EN.md)
 
+## 0.8.19 - Hotfix: Prevent Skipping the Wrong Track After a YouTube Error
+
+- Cancel pending skip and fallback actions when the player moves on to another playback attempt.
+- Log the playback position and error code to help diagnose interruptions.
+
 ## 0.8.18 - Set Your Own Playback Shortcuts
 
 - Assign shortcuts for play/pause, skip, volume up/down, and Auto DJ on/off from Shortcuts at the bottom of the sidebar.
