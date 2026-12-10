@@ -4,6 +4,10 @@ Release notes from `0.1.1` onward.
 
 **Language:** [ไทย](CHANGELOG.md) | [English](CHANGELOG_EN.md)
 
+## 0.8.20 - Hotfix: Update YouTube Music Search
+
+- Update `ytmusicapi` to `1.12.4` for song searches and Auto DJ recommendations.
+
 ## 0.8.19 - Hotfix: Prevent Skipping the Wrong Track After a YouTube Error
 
 - Cancel pending skip and fallback actions when the player moves on to another playback attempt.
