@@ -4,6 +4,11 @@ Release notes from `0.1.1` onward.
 
 **Language:** [ไทย](CHANGELOG.md) | [English](CHANGELOG_EN.md)
 
+## 0.9.1 - Hotfix: LumaCue in the Windows Volume Mixer
+
+- The app's sound is listed with the LumaCue name and icon again in the Windows volume mixer and EarTrumpet, instead of `msedgewebview2`.
+- If you had set a volume for LumaCue in a mixer, set it once more. Windows treats it as a new entry since 0.9.0.
+
 ## 0.9.0 - A New Look, in Thai and English
 
 ### Before You Update
