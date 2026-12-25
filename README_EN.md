@@ -9,7 +9,7 @@ LumaCue is a music player for Twitch streams on Windows 10 or newer. Viewers can
 ## Which file do I need?
 
 - **Regular install:** `LumaCue-Setup-Online.exe` is small and downloads the app during setup.
-- **Install without internet:** `LumaCue-Setup-Offline-<version>.exe` includes everything needed and can be kept for later.
+- **Install without internet:** `LumaCue-Setup-Offline-<version>.exe` includes everything needed and can be kept for later. A PC without Microsoft WebView2 needs the internet once, during setup.
 - **No installer:** Extract `LumaCue-win-x64-<version>.zip` and run the portable app.
 
 Files named `LumaCue-app-*`, `LumaCue-runtime-*`, `LumaCue-patch-*`, `latest.yml`, and manifest files are for the updater. You do not need to download them yourself.
@@ -17,7 +17,7 @@ Files named `LumaCue-app-*`, `LumaCue-runtime-*`, `LumaCue-patch-*`, `latest.yml
 ## Set up your stream
 
 1. Open LumaCue and add music from search, YouTube or YouTube Music links, Spotify tracks or playlists, or audio files on your PC.
-2. For viewer requests, open **Twitch**, connect your **Broadcaster** account, choose a Channel Points reward, and start listening. Custom Channel Points rewards require a Twitch Affiliate or Partner channel.
+2. For viewer requests, open **Twitch**, connect your **Broadcaster** account, choose or create a Channel Points reward, and select **Start requests**. Custom Channel Points rewards require a Twitch Affiliate or Partner channel.
 3. To show music in OBS, add a **Browser Source** with this URL. Keep LumaCue open while streaming:
 
    ```text
@@ -60,7 +60,7 @@ If antivirus software warns about LumaCue, do not disable protection or add an e
 
 ## If something isn't working
 
-- **Twitch asks for new permissions:** Use **Reconnect** on the Broadcaster account. You do not need to remove your reward or set it up again.
+- **Twitch asks for new permissions:** Select **Sign in again** on your channel account. You do not need to remove your reward or set it up again.
 - **Can't create a Channel Points reward:** Check that your channel has Twitch Affiliate or Partner status.
 - **OBS shows no track:** Keep LumaCue running and check that the Browser Source URL matches the one above.
 
