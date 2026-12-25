@@ -4,6 +4,44 @@ Release notes from `0.1.1` onward.
 
 **Language:** [ไทย](CHANGELOG.md) | [English](CHANGELOG_EN.md)
 
+## 0.9.0 - A New Look, in Thai and English
+
+### Before You Update
+- Open LumaCue as usual to update. Saved songs, the queue, overlay looks, Twitch accounts, and OBS links stay as they are. If you use the ZIP, download the new one; your data is kept.
+- Language, volume, video display, and the power-saving mode return to their defaults. You only need to set them once.
+- OBS must run on the same computer as LumaCue. The overlay no longer appears in OBS on another computer, because the app does not accept connections from other computers.
+- The app uses Microsoft Edge WebView2. If it is missing, it is installed for you, which needs an internet connection.
+
+### New Look
+- Every page is redesigned, and you can switch between Thai and English.
+- Choose between two player looks, a record sleeve or a turning cover. The queue folds into the corner, and the app takes its colors from the song cover.
+- LumaCue now uses Tauri instead of Electron. The offline installer is down from about 217 MB to 137 MB.
+
+### Overlay
+- Added 9 new looks. What you have in OBS stays the same until you choose a new one, and you can return to it from "My looks".
+- More control over the card shape, colors, cover, playback bar, entrances, and song changes, including the speed of a song change.
+- Use one OBS link, or add more so that each scene can have its own look.
+- Previews show the song that is really playing.
+- Fixed covers that appeared as a video picture with black bars.
+
+### Requests and Twitch
+- Find songs when a title has missing, extra, or wrong letters, and pick the wrong version less often.
+- Accept Spotify track links everywhere songs can be requested, including short `spotify.link` links.
+- Add only the linked song when a YouTube link also contains a playlist. Playlists can still be added in the app.
+- Use a channel point reward made on Twitch. Automatic refunds only work for rewards made in LumaCue.
+- Choose the background color of a reward. Renaming a reward no longer creates a second one.
+
+### Playback
+- Resume a song from where YouTube stopped it, and skip only when it cannot continue. Errors are kept in `player_errors.log`.
+- Keep playing the alternative when a video cannot be embedded, instead of switching back to the original, and no longer refund points after the alternative has played.
+- Auto DJ fills the queue to the length you set by itself.
+- Drop audio files from your computer onto the app.
+- The Discord status keeps up when you skip songs quickly.
+
+### Security and Updates
+- LumaCue only takes commands from this computer. Other websites open in your browser cannot control it.
+- If a new version does not open, LumaCue installed with Setup Online returns to the one before.
+
 ## 0.8.20 - Hotfix: Update YouTube Music Search
 
 - Update `ytmusicapi` to `1.12.4` for song searches and Auto DJ recommendations.
