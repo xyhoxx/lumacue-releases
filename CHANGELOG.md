@@ -4,6 +4,12 @@
 
 **ภาษา:** [ไทย](CHANGELOG.md) | [English](CHANGELOG_EN.md)
 
+## 0.9.2 - Hotfix: ช่องเสียงใน Wave Link และ EarTrumpet
+
+- Elgato Wave Link เจอ LumaCue ด้วยชื่อตัวเองอีกครั้ง และเสียงเพลงไปตามช่องที่เลือกให้ LumaCue ถ้าเคยเพิ่ม Microsoft Edge WebView2 ไว้แทน ลบออกได้
+- แก้ไอคอน LumaCue ใน EarTrumpet ที่บางครั้งขึ้นเป็นไอคอนของ Edge
+- ปรับหน้าตาและข้อความเล็กน้อย
+
 ## 0.9.1 - Hotfix: ช่องเสียงของ LumaCue ใน Windows
 
 - ช่องเสียงของแอปในตัวปรับเสียงของ Windows และ EarTrumpet กลับมาเป็นชื่อและไอคอน LumaCue แทน `msedgewebview2`
