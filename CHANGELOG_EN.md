@@ -4,6 +4,12 @@ Release notes from `0.1.1` onward.
 
 **Language:** [ไทย](CHANGELOG.md) | [English](CHANGELOG_EN.md)
 
+## 0.9.2 - Hotfix: Sound in Wave Link and EarTrumpet
+
+- Elgato Wave Link finds LumaCue under its own name again, and the music follows the channel you choose for LumaCue. If you added Microsoft Edge WebView2 there instead, you can remove it.
+- Fixed the LumaCue icon in EarTrumpet, which sometimes showed the Edge icon.
+- Small adjustments to the look and texts.
+
 ## 0.9.1 - Hotfix: LumaCue in the Windows Volume Mixer
 
 - The app's sound is listed with the LumaCue name and icon again in the Windows volume mixer and EarTrumpet, instead of `msedgewebview2`.
